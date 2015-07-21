@@ -11,16 +11,13 @@ gulp本体はグローバルに、コマンドラインツールはローカル�
 
 http://nakajmg.github.io/blog/2014-09-03/gulp-structure.html
 
-## `--save-dev`って何？
+## --save-devって何？
 
 ```
-
 npm install hoge --save-dev
 ```
 
-の`
---save-dev`
-をつけると、packege.jsonに追記してくれる。
+の`--save-dev`をつけると、packege.jsonに追記してくれる。
 
 https://docs.npmjs.com/cli/install
 
